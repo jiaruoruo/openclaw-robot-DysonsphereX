@@ -1,0 +1,22 @@
+# 敏感信息
+*.env
+*.key
+*.pem
+*secret*
+*token*
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 子仓库
+projects/hello-world/
+
+# Node
+node_modules/
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
