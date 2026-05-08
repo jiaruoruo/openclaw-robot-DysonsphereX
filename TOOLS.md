@@ -5,6 +5,7 @@
 - `tools/TOOL_SYSTEM.md` — 工具全景图 + 完整清单
 - `tools/cheatsheet.md` — 速查表（PowerShell、飞书、Cron）
 - `tools/troubleshooting.md` — 故障排查手册
+- `tools/tool-log.md` — 工具使用日志（新发现/踩坑/技巧）
 
 ## 环境信息
 - **OS**: Windows 10 (x64)
